@@ -1,0 +1,32 @@
+[
+	{
+		"school_id": "s001",
+		"school_name": "青空小学校",
+		"school_type": "elementary",
+		"postal_code": "123-4567",
+		"address": "東京都新宿区西新宿1-1-1",
+		"established_year": 1980,
+		"students": 350,
+		"teachers": 20
+	},
+	{
+		"school_id": "s002",
+		"school_name": "緑ヶ丘中学校",
+		"school_type": "junior_high",
+		"postal_code": "234-5678",
+		"address": "神奈川県横浜市青葉区青葉台2-2-2",
+		"established_year": 1975,
+		"students": 420,
+		"teachers": 28
+	},
+	{
+		"school_id": "s003",
+		"school_name": "未来高等学校",
+		"school_type": "high",
+		"postal_code": "345-6789",
+		"address": "大阪府大阪市北区梅田3-3-3",
+		"established_year": 1990,
+		"students": 600,
+		"teachers": 40
+	}
+]
