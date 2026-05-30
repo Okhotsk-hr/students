@@ -24,6 +24,13 @@
 
 ### 生徒データ
 
+#### リクエスト
+
+students.php
+school：学校ID
+grade：学年
+class：クラス（str）
+
 #### 項目
 
 - 生徒番号

@@ -1,0 +1,86 @@
+[
+    {
+		"class_id": "1A",
+		"grade": 1,
+		"class_name": "1年A組",
+		"students": 30,
+		"homeroom_teacher": "田中一郎"
+	},
+	{
+		"class_id": "1B",
+		"grade": 1,
+		"class_name": "1年B組",
+		"students": 29,
+		"homeroom_teacher": "小林美咲"
+	},
+	{
+		"class_id": "2A",
+		"grade": 2,
+		"class_name": "2年A組",
+		"students": 30,
+		"homeroom_teacher": "佐藤花子"
+	},
+	{
+		"class_id": "2B",
+		"grade": 2,
+		"class_name": "2年B組",
+		"students": 29,
+		"homeroom_teacher": "伊藤直樹"
+	},
+	{
+		"class_id": "3A",
+		"grade": 3,
+		"class_name": "3年A組",
+		"students": 29,
+		"homeroom_teacher": "鈴木次郎"
+	},
+	{
+		"class_id": "3B",
+		"grade": 3,
+		"class_name": "3年B組",
+		"students": 29,
+		"homeroom_teacher": "松本理恵"
+	},
+	{
+		"class_id": "4A",
+		"grade": 4,
+		"class_name": "4年A組",
+		"students": 29,
+		"homeroom_teacher": "高橋三郎"
+	},
+	{
+		"class_id": "4B",
+		"grade": 4,
+		"class_name": "4年B組",
+		"students": 29,
+		"homeroom_teacher": "加藤真由美"
+	},
+	{
+		"class_id": "5A",
+		"grade": 5,
+		"class_name": "5年A組",
+		"students": 29,
+		"homeroom_teacher": "中村幸子"
+	},
+	{
+		"class_id": "5B",
+		"grade": 5,
+		"class_name": "5年B組",
+		"students": 29,
+		"homeroom_teacher": "山田剛"
+	},
+	{
+		"class_id": "6A",
+		"grade": 6,
+		"class_name": "6年A組",
+		"students": 29,
+		"homeroom_teacher": "山本健一"
+	},
+	{
+		"class_id": "6B",
+		"grade": 6,
+		"class_name": "6年B組",
+		"students": 29,
+		"homeroom_teacher": "大西美穂"
+	}
+]
